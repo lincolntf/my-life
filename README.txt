@@ -1,1 +1,2 @@
-My Life V21: upload index.html, sw.js, manifest.webmanifest and both PNG icons to the existing GitHub Pages repository. Back up local app data first. V21 changes name search only; camera decoder and barcode lookup are retained from V20. New logo included. Live search still requires device testing.
+My Life V22 — Food screen polish
+Upload index.html, sw.js, manifest.webmanifest and both PNG icons to your existing GitHub Pages repository. Keep the same site address and export a backup first. V21 search and V20 scanner retained. Product details open in a dismissible sheet; offline modes hidden, automatic cache retained.
