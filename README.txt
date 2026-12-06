@@ -1,2 +1,1 @@
-My Life V22 — Food screen polish
-Upload index.html, sw.js, manifest.webmanifest and both PNG icons to your existing GitHub Pages repository. Keep the same site address and export a backup first. V21 search and V20 scanner retained. Product details open in a dismissible sheet; offline modes hidden, automatic cache retained.
+My Life V23. Upload index.html, manifest.webmanifest, sw.js and both PNG icons to the same GitHub Pages repository. Back up data first. Existing storage key is unchanged. Voice entry uses browser speech recognition if available or keyboard dictation; always review before saving. Nutrition overview is clearly marked sample data. No live iPhone tests performed.
