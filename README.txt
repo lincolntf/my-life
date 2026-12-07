@@ -1,2 +1,2 @@
-My Life V27
-Replace the six files in your existing GitHub Pages repository. Export a backup first; storage keys and data format are unchanged. Calendar add/edit uses a body-level native dialog with a scrollable form and pinned actions. Floating add button stays above navigation. Shared responsive time/date field styles also cover Quick add and sleep tracking.
+My Life V28 — serving label and daily meal overview update.
+Replace index.html, manifest.webmanifest, sw.js and both icons in the existing GitHub Pages repository. Export a backup before updating. Existing local data keys and raw product labels are unchanged. Serving conversions require matching label units or an explicit serving weight; unconvertible entries show the reference label. The daily overview groups foods by meal, not aggregate calorie/macronutrient totals. No private data is included.
