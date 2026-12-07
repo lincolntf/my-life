@@ -1,2 +1,2 @@
-My Life V28 — serving label and daily meal overview update.
-Replace index.html, manifest.webmanifest, sw.js and both icons in the existing GitHub Pages repository. Export a backup before updating. Existing local data keys and raw product labels are unchanged. Serving conversions require matching label units or an explicit serving weight; unconvertible entries show the reference label. The daily overview groups foods by meal, not aggregate calorie/macronutrient totals. No private data is included.
+My Life V29 — daily nutrition overview and optional editable targets.
+Replace index.html, manifest.webmanifest, sw.js and both icons in your existing GitHub Pages repository. Export a private backup first. No targets or sample foods are prefilled. Targets are stored locally in existing backup data. Totals use portion-adjusted reference labels; missing or unknown conversions are flagged, never assumed to be zero.
