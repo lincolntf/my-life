@@ -1,2 +1,2 @@
-My Life V26
-Replace the six files in the existing GitHub Pages repository. Back up your data first. Nutrition overview displays real selected product label values per 100 g/ml, with dashes for unavailable data; no fictional fixtures or daily calorie/macro targets or totals. Existing diary, search, scanner, storage and cleanup remain unchanged.
+My Life V27
+Replace the six files in your existing GitHub Pages repository. Export a backup first; storage keys and data format are unchanged. Calendar add/edit uses a body-level native dialog with a scrollable form and pinned actions. Floating add button stays above navigation. Shared responsive time/date field styles also cover Quick add and sleep tracking.
